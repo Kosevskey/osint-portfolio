@@ -59,15 +59,31 @@ Berichte die nachweisen, dass zwischen einem nachgewiesenen Systemeintritt und w
 - Welche Einschränkungen hat die Quelle?
 Es wurden oft über Logs und forensische Analysen berichtet, jedoch enthält das Dokument keine offiziellen einzelnen Berichte zu bestimmten Analysen als Nachweis.
 
-### S02 – [Titel]
+### S02 – [British Library: Employee data leaked in cyber attack]
 
-- Herausgeber:
-- Veröffentlichungsdatum:
-- URL:
-- Quellentyp:
+- Herausgeber:BBC
+- Veröffentlichungsdatum: 21. November 2023
+- URL: https://www.bbc.com/news/entertainment-arts-67484639
+- Quellentyp: Sekundär
 - Welche Ermittlungsfragen behandelt die Quelle?
+1, 3
 - Welche Informationen stammen aus erster Hand?
+Zitat eines Posts auf X vom offiziellen Account der British Library; NCSC Zitat; Screenshot eines Timers von der Hackergruppe und der Preis; 
 - Welche Einschränkungen hat die Quelle?
+Die Analyse stammt von Joe Tidy, einem Cyber-Experten von BBC, der vermutlich nicht in den Ermittlungen direkt beteiligt war sondern seine Expertenmeinung abgibt.
+
+### S03 – [Deconstructing the British Library Cyber Attack]
+
+- Herausgeber: Databarracks
+- Veröffentlichungsdatum: 13. Mai 2026
+- URL: https://149358996.fs1.hubspotusercontent-eu1.net/hubfs/149358996/databarracks-homepage-poc/files/2026-05-Databarracks-Anatomy-of-a-Crisis-Deconstructing-the-British-Library-Cyber-Attack.pdf
+- Quellentyp: Tertiär
+- Welche Ermittlungsfragen behandelt die Quelle?
+Es wird auf jede Frage eingegangen, der Fokus der Analyse liegt aber auf der zeitlichen Abfolge der Ereignisse, und den Folgen der Attacke
+- Welche Informationen stammen aus erster Hand?
+Die Quelle enthält keine direkten Statements der BL, die Analyse sowie der report stammen von Databarracks. Zitate von NCSC (Ciaran Martin, CEO) sind enthalten.
+- Welche Einschränkungen hat die Quelle?
+
 
 ## 6. Erkenntnisprotokoll
 
